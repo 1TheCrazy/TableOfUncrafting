@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "multi_bench",
+  "key": {
+    "#": "minecraft:crafting_table",
+    "A": "#minecraft:axes",
+    "D": "minecraft:diamond",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    " D ",
+    "A#A",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tableofuncrafting:uncrafting_table"
+  }
+}
