@@ -47,3 +47,7 @@ sourceSets.configureEach {
         }
     }
 }
+
+tasks.withType(Javadoc).configureEach {
+    options.addBooleanOption('Xdoclint:all,-missing', true)
+}
